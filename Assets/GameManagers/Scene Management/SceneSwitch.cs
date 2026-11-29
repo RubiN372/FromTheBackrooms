@@ -57,6 +57,23 @@ public static class SceneSwitch
         EditorSceneManager.OpenScene("Assets/Scenes/Level 0/Level_0.unity");
         EditorSceneManager.OpenScene("Assets/GameManagers/PlayerScene.unity", OpenSceneMode.Additive);
     }
+     [MenuItem("Scene Switch/Procedural Level")]
+    static void ChangeSceneToProceduralLevel()
+    {
+        for (int i = 0; i < EditorSceneManager.sceneCount; i++)
+        {
+            if (EditorSceneManager.GetSceneAt(i).isDirty)
+            {
+                Debug.Log("One of the scenes needs a saverino!");
+                return;
+            }
+        }
+        PreviousScene = EditorSceneManager.GetActiveScene().path;
+
+        EditorSceneManager.OpenScene("Assets/Scenes/Procedural Test/Procedural Level.unity");
+        EditorSceneManager.OpenScene("Assets/GameManagers/PlayerScene.unity", OpenSceneMode.Additive);
+    }
+
 }
 
 #endif
