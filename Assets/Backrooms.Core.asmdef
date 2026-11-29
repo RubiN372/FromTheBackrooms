@@ -1,5 +1,5 @@
 {
-  "name": "BackroomsCore",
+  "name": "Backrooms.Core",
   "references": [
     "AstarPathfindingProject",
     "Unity.Cinemachine",
