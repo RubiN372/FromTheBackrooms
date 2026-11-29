@@ -44,7 +44,7 @@ namespace CodeMonkey.Utils
         {
             if (cachedCanvasTransform == null)
             {
-                Canvas canvas = MonoBehaviour.FindObjectsByType<Canvas>(FindObjectsSortMode.None)[0];
+                Canvas canvas = MonoBehaviour.FindObjectsByType<Canvas>(FindObjectsInactive.Exclude, FindObjectsSortMode.None)[0];
                 if (canvas != null)
                 {
                     cachedCanvasTransform = canvas.transform;
