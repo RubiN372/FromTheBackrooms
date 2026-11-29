@@ -1,7 +1,7 @@
 ﻿<Solution>
   <Project Path="AstarPathfindingProject.csproj" />
-  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="BackroomsCore.csproj" />
+  <Project Path="BackroomsScenes.csproj" />
   <Project Path="PackageToolsEditor.csproj" />
-  <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="AstarPathfindingProjectEditor.csproj" />
 </Solution>

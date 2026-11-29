@@ -1,0 +1,14 @@
+{
+  "name": "BackroomsCore",
+  "references": [
+    "AstarPathfindingProject",
+    "Unity.Cinemachine",
+    "Unity.InputSystem",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.TextMeshPro",
+    "Unity.VisualScripting.Core",
+    "UnityEngine.UI",
+    "Unity.RenderPipelines.Universal.2D.Runtime"
+  ]
+}

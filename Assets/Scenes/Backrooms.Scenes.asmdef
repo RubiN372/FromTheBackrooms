@@ -1,0 +1,13 @@
+{
+  "name": "BackroomsScenes",
+  "references": [
+    "BackroomCore",
+    "AstarPathfindingProject",
+    "Unity.InputSystem",
+    "Unity.VisualScripting.Core",
+    "Unity.RenderPipelines.Core.Runtime",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.RenderPipelines.Universal.2D.Runtime",
+    "UnityEngine.UI"
+  ]
+}
