@@ -19,7 +19,7 @@ public class SI_MusicHandler : MonoBehaviour
 
     private void Awake()
     {
-        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None))
+        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsInactive.Exclude, FindObjectsSortMode.None))
         {
             if (go.name == "[SoundInstanceMusicLive]")
             {
@@ -72,7 +72,7 @@ public class SI_MusicHandler : MonoBehaviour
         audioSource.clip = audioClip;
         StartCoroutine(Play(1 / fadeSpeed));
 
-        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None))
+        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsInactive.Exclude, FindObjectsSortMode.None))
         {
             SoundInstance.CurrentMusic = Storage.GetMusic(name);
             go.SendMessage("OnMusicStarted", Storage.GetMusic(name), SendMessageOptions.DontRequireReceiver);
@@ -128,7 +128,7 @@ public class SI_MusicHandler : MonoBehaviour
         }
         audioSource.Stop();
 
-        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None))
+        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsInactive.Exclude, FindObjectsSortMode.None))
         {
             go.SendMessage("OnMusicStopped", SendMessageOptions.DontRequireReceiver);
         }
@@ -137,7 +137,7 @@ public class SI_MusicHandler : MonoBehaviour
         audioSource.clip = audioClip;
 
         SoundInstance.CurrentMusic = Storage.GetMusic(name);
-        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None))
+        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsInactive.Exclude, FindObjectsSortMode.None))
         {
             go.SendMessage("OnMusicStarted", Storage.GetMusic(name), SendMessageOptions.DontRequireReceiver);
         }
@@ -160,7 +160,7 @@ public class SI_MusicHandler : MonoBehaviour
         }
         audioSource.Stop();
 
-        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None))
+        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsInactive.Exclude, FindObjectsSortMode.None))
         {
             go.SendMessage("OnMusicStopped", SendMessageOptions.DontRequireReceiver);
         }
@@ -180,7 +180,7 @@ public class SI_MusicHandler : MonoBehaviour
         }
         audioSource.Pause();
 
-        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None))
+        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsInactive.Exclude, FindObjectsSortMode.None))
         {
             go.SendMessage("OnMusicPaused", SendMessageOptions.DontRequireReceiver);
         }
@@ -192,7 +192,7 @@ public class SI_MusicHandler : MonoBehaviour
         float currentTime = 0;
         float start = audioSource.volume;
 
-        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None))
+        foreach (GameObject go in Object.FindObjectsByType<GameObject>(FindObjectsInactive.Exclude, FindObjectsSortMode.None))
         {
             go.SendMessage("OnMusicResume", SendMessageOptions.DontRequireReceiver);
         }

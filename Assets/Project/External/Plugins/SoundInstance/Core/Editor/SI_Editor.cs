@@ -29,7 +29,7 @@ public class SI_Editor : EditorWindow
     private static void AddManager()
     {
 
-        GameObject[] gos = (GameObject[])UnityEngine.Object.FindObjectsByType<GameObject>(FindObjectsSortMode.None);
+        GameObject[] gos = (GameObject[])UnityEngine.Object.FindObjectsByType<GameObject>(FindObjectsInactive.Exclude, FindObjectsSortMode.None);
         foreach (GameObject go in gos)
         {
             if (go.name == "[SoundInstanceHandler]")
