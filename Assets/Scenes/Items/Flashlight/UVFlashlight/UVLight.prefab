@@ -10,6 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 4678257510891305056}
   - component: {fileID: 8958705842991331366}
+  - component: {fileID: 708200000000000001}
+  - component: {fileID: 708200000000000002}
   m_Layer: 10
   m_Name: UVLight
   m_TagString: Untagged
@@ -42,8 +44,8 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 073797afb82c5a1438f328866b10b3f0, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
+  m_Name:
+  m_EditorClassIdentifier:
   m_ComponentVersion: 4
   m_LightType: 3
   m_BlendStyleIndex: 1
@@ -108,3 +110,30 @@ MonoBehaviour:
       type: {class: 'Provider2DCache`1[[UnityEngine.Rendering.Universal.Light2DProvider, Unity.RenderPipelines.Universal.2D.Runtime]]', ns: UnityEngine.Rendering.Universal, asm: Unity.RenderPipelines.Universal.2D.Runtime}
       data:
         m_Cache: []
+--- !u!114 &708200000000000001
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 900725099051283232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23496c89bc1149d9a64d6f14f1b3c18d, type: 3}
+  m_Name:
+  m_EditorClassIdentifier:
+  maxPower: 100
+  currentPower: 100
+  drainPerSecond: 1
+--- !u!114 &708200000000000002
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_GameObject: {fileID: 900725099051283232}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 03e34c5152ec4a9eb2a72645d35c60ca, type: 3}
+  m_Name: ''
+  m_EditorClassIdentifier: ''

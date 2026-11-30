@@ -18,4 +18,9 @@ public class Item : ScriptableObject
     {
         return Instantiate(itemPrefab, GameManager.instance.player.transform.position, itemPrefab.transform.rotation);
     }
+
+    public virtual Item CreateInventoryInstance()
+    {
+        return this;
+    }
 }

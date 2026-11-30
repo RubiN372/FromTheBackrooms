@@ -33,7 +33,7 @@ public class Inventory : MonoBehaviour
             return false;
         }
 
-        items.Add(item);
+        items.Add(item.CreateInventoryInstance());
         if (onItemChangedCallback != null) onItemChangedCallback.Invoke();
         if (onItemChangedTrigger != null) onItemChangedTrigger.Invoke();
 
