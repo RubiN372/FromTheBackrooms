@@ -104,7 +104,7 @@ public class PitfallsManager : MonoBehaviour
 
     private void Fall()
     {
-        player.GetComponent<BoxCollider2D>().enabled = false;
+        player.GetComponent<BoxCollider2D>().enabled = true;
         player.GetComponent<Rigidbody2D>().linearVelocity = new Vector2(0, 0);
         StopMinigame(false);
         animator.SetTrigger("Fall");
